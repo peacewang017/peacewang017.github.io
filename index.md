@@ -8,10 +8,11 @@ I am an M.S. student in Electrical and Computer Engineering at the University of
 
 ## Research Interests
 
-My research interests lie in **foundation models**, particularly:
+My research interests lie in **foundation models** <span class="note">(LLMs, VLMs)</span>, particularly:
 
-- **Model architecture & Mechanistic interpretability**
-- **Real-world applications**
+- **Model architecture**
+- **Mechanistic interpretability**
+- **Real-world applications and evaluation**
 
 {% include_relative _includes/publications.md %}
 
