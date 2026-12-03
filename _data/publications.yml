@@ -1,8 +1,12 @@
 # One entry per paper, newest first. "venue" is the line under the authors,
-# e.g. "Preprint, arXiv:2610.15227, 2026" or "NeurIPS 2026".
+# e.g. "Under review at a conference" or "NeurIPS 2026"; it may carry a link, as
+# the arXiv number does below. Optional links shown as a row of icons under it:
+# arxiv, pdf, code, page, bibtex — best used when a paper has more than one.
 papers:
+  - title: "AdaDual: Adaptive Dual Guidance for Constrained Discrete Diffusion"
+    authors: "Zhiheng Tan, Yuchen Liang, <strong>Zhengyang Luo</strong>, Liyue Shen, Ness B. Shroff, Yingbin Liang"
+    venue: "Under review at a journal"
+
   - title: "Understanding Unified VLMs: From Attention Probing to Guidance Tuning for Multimodal Generation"
     authors: "<strong>Zhengyang Luo</strong>, Xiaoyu Qiu, Zhiheng Tan, Yuchen Liang, Yingbin Liang, Liyue Shen"
-    venue: "Preprint, arXiv:2610.15227, 2026"
-    arxiv: https://arxiv.org/abs/2610.15227
-    pdf: https://arxiv.org/pdf/2610.15227
+    venue: 'Under review at a conference, <a href="https://arxiv.org/abs/2610.15227" target="_blank" rel="noopener">arXiv:2610.15227</a>'
