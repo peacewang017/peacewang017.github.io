@@ -5,7 +5,7 @@
 papers:
   - title: "AdaDual: Adaptive Dual Guidance for Constrained Discrete Diffusion"
     authors: "Zhiheng Tan, Yuchen Liang, <strong>Zhengyang Luo</strong>, Liyue Shen, Ness B. Shroff, Yingbin Liang"
-    venue: "Under review at a journal"
+    venue: 'Under review at a journal, <a href="https://arxiv.org/abs/2612.00816" target="_blank" rel="noopener">arXiv:2612.00816</a>'
 
   - title: "Understanding Unified VLMs: From Attention Probing to Guidance Tuning for Multimodal Generation"
     authors: "<strong>Zhengyang Luo</strong>, Xiaoyu Qiu, Zhiheng Tan, Yuchen Liang, Yingbin Liang, Liyue Shen"
