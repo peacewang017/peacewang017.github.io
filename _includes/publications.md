@@ -1,4 +1,4 @@
-## Publications
+## Projects
 
 {% for pub in site.data.publications.papers %}
 <div class="pub">
