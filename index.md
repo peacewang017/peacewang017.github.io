@@ -8,10 +8,10 @@ I am an M.S. student in Electrical and Computer Engineering at the University of
 
 ## Research Interests
 
-My research interests lie in **foundation models** <span class="note">(LLMs, VLMs)</span>, particularly:
+My research interests lie in **foundation models** <span class="note">(LLMs, VLMs, diffusion models)</span>, particularly:
 
-- **Model architecture**
-- **Mechanistic interpretability**
+- **Efficient architecture**: <span class="note">linear attention, sparse attention, etc.</span>
+- **Mechanistic interpretability**: <span class="note">probing, SAE, circuit analysis, etc.</span>
 - **Real-world applications and evaluation**
 
 {% include_relative _includes/publications.md %}
