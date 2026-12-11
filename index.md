@@ -11,6 +11,7 @@ I am an M.S. student in Electrical and Computer Engineering at the University of
 My research interests lie in **foundation models** <span class="note">(LLMs, VLMs, diffusion models)</span>, particularly:
 
 - **Efficient architecture**: <span class="note">linear attention, sparse attention, etc.</span>
+- **Inference-time optimization**: <span class="note">guidance methods, samplers, etc.</span>
 - **Mechanistic interpretability**: <span class="note">probing, SAE, causal tracing, etc.</span>
 - **Real-world applications and evaluation**
 
